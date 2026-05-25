@@ -1,0 +1,30 @@
+{
+  "name": "20260525_weather_api",
+  "version": "1.0.0",
+  "description": "A simple CLI tool for calling weather APIs by selecting a city or entering its latitude and longitude.",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx ts-node src/index.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "keywords": [
+    "weather",
+    "api",
+    "cli",
+    "typescript",
+    "nodejs",
+    "jest"
+  ],
+  "author": "uya0526-design",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.9.1",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
